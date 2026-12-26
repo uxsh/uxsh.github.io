@@ -89,7 +89,7 @@ export const PROFILE = {
   name: 'Shubham Singh',
   role: 'Software Engineer',
   /** Domain prefix shown inside the floating top browser address bar */
-  domain: 'shubhamsingh.dev',
+  domain: 'uxsh.github.io',
   /** Availability pill in the top bar (set showLiveDot: false to hide dot) */
   availabilityText: 'Open to Roles',
   showLiveDot: true,
