@@ -106,12 +106,13 @@ export const PROFILE = {
   /** Resume file downloaded from the resume view */
   resumeUrl: '/src/assets/Shubham_Singh_Resume.docx',
   /** Background atmospheric image behind the glass window */
-  backdropUrl: '/src/assets/images/spatial_backdrop_1798298165656.jpg',
+  backdropUrl: '/src/assets/images/background.jpg',
   /** External links shown in the sidebar and resume view */
   links: {
     github: 'https://github.com/uxsh',
     githubLabel: 'GitHub',
     linkedin: 'https://linkedin.com/in/0xshubhamsingh',
+    x: 'https://x.com/theshubsingh',
   },
   /** Work With Me card copy on the right rail */
   workCardTitle: 'Work With Me',
@@ -140,7 +141,7 @@ export const FEATURED_PROJECT: ProjectItem = {
   stackFull: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis/BullMQ', 'Gemini API'],
   imageUrl: '/src/assets/images/meridian_hero_1798298165527.jpg',
   imageAlt: 'Meridian multi-agent knowledge graph visualization',
-  githubUrl: 'https://github.com/uxsh',
+  githubUrl: 'https://github.com/uxsh/meridian',
   liveUrl: 'https://github.com/uxsh',
   year: '2026',
   architectureHighlights: [
@@ -313,7 +314,7 @@ export const HIGHLIGHTS: HighlightItem[] = [
   {
     id: 'quant-research',
     title: 'WorldQuant BRAIN',
-    subtitle: 'Research Consultant · Gold Rank',
+    subtitle: 'Research Consultant · Gold Level',
     period: '2026',
   },
 ];
@@ -342,14 +343,14 @@ export const RESUME_ENTRIES: ResumeEntry[] = [
   },
   {
     id: 'worldquant',
-    title: 'Research Consultant - Gold Level',
-    organization: 'WorldQuant',
-    period: 'May 2026-Present',
+    title: 'Research Consultant',
+    organization: 'WorldQuant BRAIN · Remote',
+    period: '2026-Present',
     description:
       'Developing systematic quantitative Alpha models for global financial markets.',
     highlights: [
-      'Achieved Gold-level Rank',
-      'Qualified through the International Quant Championship 2026',
+      'Achieved Gold Level',
+      'Qualified the International Quant Championship 2026',
       'Built and backtested systematic mathematical signal models',
       'Automated research workflows using BRAIN API and QuantumLeap training',
     ],
@@ -358,7 +359,7 @@ export const RESUME_ENTRIES: ResumeEntry[] = [
     id: 'uptoskills',
     title: 'Data Mining & Analyst Intern',
     organization: 'UptoSkills · Remote',
-    period: 'Dec 2026-Present',
+    period: '2026-Present',
     description:
       'Working with structured data extraction, cleaning, and exploratory analytics.',
     highlights: [

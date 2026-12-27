@@ -99,7 +99,7 @@ export default function App() {
         onSelectView={(view) => navigateTo(view)}
       />
 
-      <div className="relative min-h-screen w-full flex flex-col items-center lg:justify-center p-gutter-md lg:p-gutter-lg pb-24 lg:pb-gutter-lg overflow-x-hidden">
+      <div className="relative min-h-screen w-full flex flex-col items-center lg:justify-start p-gutter-md lg:p-gutter-lg pb-24 lg:pb-gutter-lg overflow-x-hidden">
       {/* MODULAR BLOCK: Floating Spatial Browser Bar (All Devices) */}
       <BrowserTopBar
         activeView={activeView}
@@ -107,6 +107,7 @@ export default function App() {
         canGoForward={historyIndex < history.length - 1}
         onBack={handleBack}
         onForward={handleForward}
+        onOpenWorkView={() => navigateTo('work')}
         isDark={isDark}
         onToggleTheme={() => setIsDark((prev) => !prev)}
       />
@@ -120,11 +121,11 @@ export default function App() {
       </div>
 
       {/* Main Spatial Stage: Detached Pill Rail + Frosted Glass Application Window */}
-      <div className="relative z-10 w-full max-w-6xl flex items-center gap-gutter-md">
+      <div className="relative z-10 w-full max-w-6xl flex items-center lg:items-stretch gap-gutter-md lg:min-h-[calc(100vh-7.125rem)]">
         <div className="hidden lg:block w-14 shrink-0" aria-hidden="true" />
 
         {/* Consistent Frosted Glass Application Window across mobile, tablet, and desktop */}
-        <div className="flex-1 min-w-0 rounded-xl bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/75 backdrop-blur-2xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+        <div className="liquid-glass flex-1 min-w-0 rounded-xl bg-light-surface-container-low/65 dark:bg-dark-surface-container-low/62 backdrop-blur-xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
           {/* MODULAR BLOCK: Desktop Left Translucent Sidebar */}
           <Sidebar
             activeView={activeView}
@@ -139,10 +140,10 @@ export default function App() {
                 type="button"
                 onClick={() => navigateTo('resume')}
                 aria-current={activeView === 'resume' ? 'page' : undefined}
-                className={`inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full backdrop-blur-md font-label text-label-lg border whitespace-nowrap shrink-0 transition-colors duration-120 ease-out cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary ${
+                className={`liquid-glass inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full backdrop-blur-md font-label text-label-lg border whitespace-nowrap shrink-0 transition-colors duration-120 ease-out cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary ${
                   activeView === 'resume'
                     ? 'bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface border-transparent'
-                    : 'bg-light-surface-container-high/80 dark:bg-dark-surface-container-high/70 text-light-on-surface dark:text-dark-on-surface border-light-outline-variant/50 dark:border-dark-outline-variant/50 hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest'
+                    : 'bg-light-surface-container-high/68 dark:bg-dark-surface-container-high/58 text-light-on-surface dark:text-dark-on-surface border-light-outline-variant/50 dark:border-dark-outline-variant/50 hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest'
                 }`}
               >
                 Resume
@@ -151,7 +152,7 @@ export default function App() {
                 type="button"
                 onClick={() => navigateTo('work')}
                 aria-current={activeView === 'work' ? 'page' : undefined}
-                className={`inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg border whitespace-nowrap shrink-0 transition-all duration-120 ease-out active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary ${
+                className={`liquid-glass inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg border whitespace-nowrap shrink-0 transition-all duration-120 ease-out active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary ${
                   activeView === 'work'
                     ? 'bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface border-transparent'
                     : 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:opacity-90'

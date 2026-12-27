@@ -15,7 +15,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <article className="group h-full rounded-xl bg-light-surface-container/80 dark:bg-dark-surface-container/70 backdrop-blur-xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40 overflow-hidden flex flex-col justify-between transition-transform duration-120 ease-out hover:-translate-y-0.5">
+    <article className="liquid-glass group h-full rounded-xl bg-light-surface-container/66 dark:bg-dark-surface-container/58 backdrop-blur-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 overflow-hidden flex flex-col justify-between transition-transform duration-120 ease-out hover:-translate-y-0.5">
       <div>
         <button
           type="button"
@@ -40,7 +40,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
             </div>
           )}
           <span
-            className={`absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-lowest/80 backdrop-blur-md font-mono text-mono-sm tabular-nums whitespace-nowrap ${
+            className={`liquid-glass absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-lowest/80 backdrop-blur-md font-mono text-mono-sm tabular-nums whitespace-nowrap ${
               project.badgeTone === 'tertiary'
                 ? 'text-dark-tertiary'
                 : 'text-dark-primary'
@@ -68,7 +68,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
           type="button"
           onClick={() => onOpen(project)}
           aria-label={`Open ${project.title} demo`}
-          className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-high/80 dark:bg-dark-surface-container-high/80 text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors duration-120 ease-out shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary"
+          className="liquid-glass inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-high/68 dark:bg-dark-surface-container-high/65 text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors duration-120 ease-out shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary"
         >
           <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
         </button>

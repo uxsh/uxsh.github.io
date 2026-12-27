@@ -46,7 +46,7 @@ export function ProjectModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-gutter-md sm:p-gutter-lg bg-dark-surface-container-lowest/75 backdrop-blur-md"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-gutter-md sm:p-gutter-lg bg-dark-surface-container-lowest/60 backdrop-blur-sm"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -55,11 +55,11 @@ export function ProjectModal({
         role="dialog"
         aria-modal="true"
         aria-labelledby="project-modal-title"
-        className="animate-modal-enter w-full max-w-xl max-h-[90vh] overflow-y-auto p-gutter-lg sm:p-gutter-xl rounded-xl bg-light-surface-container-low/95 dark:bg-dark-surface-container-low/95 backdrop-blur-2xl border border-light-outline-variant/50 dark:border-dark-outline-variant/50 flex flex-col gap-gutter-md"
+        className="liquid-glass animate-modal-enter w-full max-w-xl max-h-[90vh] overflow-y-auto p-gutter-lg sm:p-gutter-xl rounded-xl bg-light-surface-container-low/85 dark:bg-dark-surface-container-low/85 backdrop-blur-2xl border border-light-outline-variant/50 dark:border-dark-outline-variant/50 flex flex-col gap-gutter-md"
       >
         {/* Modal Top Row */}
         <div className="flex items-center justify-between gap-gutter-sm">
-          <span className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
+          <span className="liquid-glass inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
             <span className="w-2 h-2 rounded-full bg-live shrink-0" aria-hidden="true" />
             <span className="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface whitespace-nowrap">
               Live
@@ -69,7 +69,7 @@ export function ProjectModal({
             type="button"
             onClick={onClose}
             aria-label="Close project preview"
-            className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out cursor-pointer"
+            className="liquid-glass inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out cursor-pointer"
           >
             <X className="w-4 h-4" aria-hidden="true" />
           </button>
@@ -88,7 +88,7 @@ export function ProjectModal({
               {project.stackFull.join(' · ')}
             </p>
           </div>
-          <span className="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums whitespace-nowrap shrink-0">
+          <span className="liquid-glass px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums whitespace-nowrap shrink-0">
             {project.badgeText}
           </span>
         </div>
@@ -97,7 +97,7 @@ export function ProjectModal({
         <div
           role="tablist"
           aria-label="Project details"
-          className="inline-flex items-center gap-1 p-1 rounded-full bg-light-surface-container-high/70 dark:bg-dark-surface-container-high/70 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 self-start"
+          className="liquid-glass inline-flex items-center gap-1 p-1 rounded-full bg-light-surface-container-high/58 dark:bg-dark-surface-container-high/58 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 self-start"
         >
           {(
             [
@@ -114,7 +114,7 @@ export function ProjectModal({
               onClick={() => setActiveTab(tab.id)}
               className={`px-gutter-md py-1.5 rounded-full font-label text-label-sm whitespace-nowrap transition-colors duration-120 ease-out cursor-pointer ${
                 activeTab === tab.id
-                  ? 'bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface'
+                  ? 'liquid-glass bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface'
                   : 'text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface'
               }`}
             >
@@ -141,7 +141,7 @@ export function ProjectModal({
         )}
 
         {activeTab === 'architecture' && (
-          <ul className="flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container/70 dark:bg-dark-surface-container/70 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
+          <ul className="liquid-glass flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container/58 dark:bg-dark-surface-container/58 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
             {project.architectureHighlights.map((highlight) => (
               <li
                 key={highlight}
@@ -158,7 +158,7 @@ export function ProjectModal({
         )}
 
         {activeTab === 'sandbox' && currentSample && (
-          <div className="flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container/80 dark:bg-dark-surface-container/80 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
+          <div className="liquid-glass flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container/68 dark:bg-dark-surface-container/68 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
             {project.sandboxSamples.length > 1 && (
               <div className="flex flex-wrap items-center gap-gutter-xs pb-gutter-xs">
                 {project.sandboxSamples.map((_, idx) => (
@@ -171,7 +171,7 @@ export function ProjectModal({
                     }}
                     className={`px-gutter-sm py-1 rounded-full font-mono text-mono-sm cursor-pointer border transition-colors duration-120 ease-out ${
                       sampleIndex === idx
-                        ? 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border-transparent'
+                        ? 'liquid-glass bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border-transparent'
                         : 'bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant border-light-outline-variant/40 dark:border-dark-outline-variant/40'
                     }`}
                   >
@@ -232,7 +232,7 @@ export function ProjectModal({
             <button
               type="button"
               onClick={() => setRunCount((c) => c + 1)}
-              className="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest cursor-pointer"
+              className="liquid-glass self-start inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest cursor-pointer"
             >
               <Play className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
               <span>Replay Trace</span>
@@ -256,7 +256,7 @@ export function ProjectModal({
             <button
               type="button"
               onClick={onClose}
-              className="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg whitespace-nowrap cursor-pointer hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out"
+              className="liquid-glass px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg whitespace-nowrap cursor-pointer hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out"
             >
               Close
             </button>
@@ -266,7 +266,7 @@ export function ProjectModal({
                 onClose();
                 onBuildSimilar(project.title);
               }}
-              className="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg whitespace-nowrap cursor-pointer hover:opacity-90 transition-opacity duration-120 ease-out"
+              className="liquid-glass px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg whitespace-nowrap cursor-pointer hover:opacity-90 transition-opacity duration-120 ease-out"
             >
               Build Something Similar
             </button>

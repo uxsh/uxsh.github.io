@@ -28,7 +28,7 @@ export function MobileBottomDock({
   return (
     <nav
       aria-label="Mobile bottom navigation"
-      className="no-print lg:hidden fixed bottom-gutter-md left-gutter-md right-gutter-md z-30 grid grid-cols-4 gap-1 p-1.5 rounded-full bg-light-surface-container-low/85 dark:bg-dark-surface-container-low/85 backdrop-blur-2xl border border-light-outline-variant/50 dark:border-dark-outline-variant/50"
+      className="liquid-glass no-print lg:hidden fixed bottom-gutter-md left-gutter-md right-gutter-md z-30 grid grid-cols-4 gap-1 p-1.5 rounded-full bg-light-surface-container-low/70 dark:bg-dark-surface-container-low/70 backdrop-blur-xl border border-light-outline-variant/50 dark:border-dark-outline-variant/50"
     >
       {dockItems.map((item) => {
         const Icon = item.icon;
@@ -41,7 +41,7 @@ export function MobileBottomDock({
             aria-current={isActive ? 'page' : undefined}
             className={`flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-gutter-xs px-2 sm:px-gutter-md py-1.5 sm:py-gutter-sm rounded-full font-label text-[11px] sm:text-label-sm whitespace-nowrap cursor-pointer transition-colors duration-120 ease-out min-h-[44px] ${
               isActive
-                ? 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container'
+                ? 'liquid-glass bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container'
                 : 'text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high/50 dark:hover:bg-dark-surface-container-high/50'
             }`}
           >

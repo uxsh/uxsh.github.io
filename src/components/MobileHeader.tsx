@@ -23,7 +23,7 @@ export function MobileHeader({ onOpenWorkView, isWorkActive }: MobileHeaderProps
     .toUpperCase();
 
   return (
-    <header className="no-print lg:hidden flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low/80 dark:bg-dark-surface-container-low/75 backdrop-blur-2xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+    <header className="liquid-glass no-print lg:hidden flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low/65 dark:bg-dark-surface-container-low/62 backdrop-blur-xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40">
       <div className="flex items-center gap-gutter-sm min-w-0">
         {!avatarError ? (
           <img
@@ -52,7 +52,7 @@ export function MobileHeader({ onOpenWorkView, isWorkActive }: MobileHeaderProps
       <button
         type="button"
         onClick={onOpenWorkView}
-        className="sm:hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high/80 dark:bg-dark-surface-container-high/70 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer"
+        className="liquid-glass sm:hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high/68 dark:bg-dark-surface-container-high/58 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer"
       >
         {PROFILE.showLiveDot && (
           <span className="w-2 h-2 rounded-full bg-live shrink-0" aria-hidden="true" />
@@ -67,7 +67,7 @@ export function MobileHeader({ onOpenWorkView, isWorkActive }: MobileHeaderProps
         type="button"
         onClick={onOpenWorkView}
         aria-current={isWorkActive ? 'page' : undefined}
-        className={`hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full font-label text-label-sm whitespace-nowrap shrink-0 cursor-pointer transition-colors duration-120 ease-out ${
+        className={`liquid-glass hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full font-label text-label-sm whitespace-nowrap shrink-0 cursor-pointer transition-colors duration-120 ease-out ${
           isWorkActive
             ? 'bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface'
             : 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container hover:opacity-90'

@@ -28,7 +28,7 @@ export function FloatingNavRail({
   return (
     <nav
       aria-label="Quick spatial sections"
-      className="floating-nav-rail no-print hidden lg:flex flex-col items-center gap-gutter-sm p-gutter-sm rounded-full bg-light-surface-container-low/75 dark:bg-dark-surface-container-low/70 backdrop-blur-2xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40"
+      className="liquid-glass floating-nav-rail no-print hidden lg:flex flex-col items-center gap-gutter-sm p-gutter-sm rounded-full bg-light-surface-container-low/62 dark:bg-dark-surface-container-low/58 backdrop-blur-xl border border-light-outline-variant/40 dark:border-dark-outline-variant/40"
     >
       {navItems.map((item) => {
         const Icon = item.icon;
@@ -43,7 +43,7 @@ export function FloatingNavRail({
             title={item.label}
             className={`inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-120 ease-out cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary ${
               isActive
-                ? 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container'
+                ? 'liquid-glass bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container'
                 : 'bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high'
             }`}
           >

@@ -42,7 +42,7 @@ export function Sidebar({ activeView, onSelectView }: SidebarProps) {
   ];
 
   return (
-    <aside className="no-print hidden lg:flex lg:col-span-3 p-gutter-lg border-r border-light-outline-variant/30 dark:border-dark-outline-variant/30 bg-light-surface-container-lowest/40 dark:bg-dark-surface-container-lowest/30 flex-col justify-between gap-gutter-lg">
+    <aside className="liquid-glass no-print hidden lg:flex lg:col-span-3 p-gutter-lg border-r border-light-outline-variant/30 dark:border-dark-outline-variant/30 bg-light-surface-container-lowest/30 dark:bg-dark-surface-container-lowest/22 flex-col justify-between gap-gutter-lg">
       <div className="flex flex-col gap-gutter-lg">
         {/* Engineer Identity */}
         <div className="flex items-center gap-gutter-md">
@@ -85,7 +85,7 @@ export function Sidebar({ activeView, onSelectView }: SidebarProps) {
                 aria-current={isActive ? 'page' : undefined}
                 className={`flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full font-label text-label-lg text-left transition-colors duration-120 ease-out whitespace-nowrap cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary ${
                   isActive
-                    ? 'bg-light-surface-container-high/90 dark:bg-dark-surface-container-high/80 text-light-on-surface dark:text-dark-on-surface'
+                    ? 'liquid-glass bg-light-surface-container-high/90 dark:bg-dark-surface-container-high/80 text-light-on-surface dark:text-dark-on-surface'
                     : 'text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high/50 dark:hover:bg-dark-surface-container-high/50'
                 }`}
               >
@@ -133,7 +133,7 @@ export function Sidebar({ activeView, onSelectView }: SidebarProps) {
       </div>
 
       {/* Bottom Identity Status Card */}
-      <div className="p-gutter-md rounded-lg bg-light-surface-container/70 dark:bg-dark-surface-container/60 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-sm">
+      <div className="liquid-glass p-gutter-md rounded-lg bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-sm">
         <div className="flex items-center gap-gutter-xs">
           {PROFILE.showLiveDot && (
             <span className="w-2 h-2 rounded-full bg-live shrink-0" aria-hidden="true" />

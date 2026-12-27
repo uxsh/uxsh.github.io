@@ -22,10 +22,10 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
       className="animate-panel-fade flex flex-col gap-gutter-md lg:gap-gutter-lg"
     >
       {/* Header Banner */}
-      <div className="print-surface flex flex-wrap items-center justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container/70 dark:bg-dark-surface-container/60 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
+      <div className="liquid-glass print-surface flex flex-wrap items-center justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
         <div className="flex flex-col gap-gutter-xs max-w-xl">
           <h2 className="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
-            Education &amp; Resume
+            Resume / CV
           </h2>
           <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
             {RESUME_INTRO}
@@ -37,7 +37,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
             href={PROFILE.links.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 whitespace-nowrap hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out"
+            className="liquid-glass inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 whitespace-nowrap hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out"
           >
             <Code2 className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>GitHub Profile</span>
@@ -46,7 +46,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
           <a
             href={PROFILE.resumeUrl}
             download
-            className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 whitespace-nowrap hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out cursor-pointer"
+            className="liquid-glass inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 whitespace-nowrap hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out cursor-pointer"
           >
             <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>Download Resume</span>
@@ -55,7 +55,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
           <button
             type="button"
             onClick={onOpenWorkModal}
-            className="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg whitespace-nowrap hover:opacity-90 transition-opacity duration-120 ease-out cursor-pointer"
+            className="liquid-glass inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg whitespace-nowrap hover:opacity-90 transition-opacity duration-120 ease-out cursor-pointer"
           >
             Work With Me
           </button>
@@ -67,7 +67,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
         {RESUME_ENTRIES.map((entry) => (
           <article
             key={entry.id}
-            className="print-surface p-gutter-md sm:p-gutter-lg rounded-xl bg-light-surface-container/70 dark:bg-dark-surface-container/60 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-sm"
+            className="liquid-glass print-surface p-gutter-md sm:p-gutter-lg rounded-xl bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-sm"
           >
             <div className="flex items-start justify-between gap-gutter-sm">
               <div className="min-w-0">
@@ -106,7 +106,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
       </div>
 
       {/* Technical Capabilities Grid */}
-      <div className="print-surface p-gutter-md sm:p-gutter-lg rounded-xl bg-light-surface-container/70 dark:bg-dark-surface-container/60 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-md">
+      <div className="liquid-glass print-surface p-gutter-md sm:p-gutter-lg rounded-xl bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-md">
         <h3 className="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
           Technical Capabilities
         </h3>

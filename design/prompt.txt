@@ -1,1 +1,0 @@
-Build this into a real portfolio website. Make the code modular so that I can edit the website on my own later, like adding projects, changing any data, etc. Add comments to tell me which are the modular blocks and which I need to change/can change.  You can hotlink images from the html

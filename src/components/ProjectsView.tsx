@@ -37,10 +37,10 @@ export function ProjectsView({ onOpenProject }: ProjectsViewProps) {
       aria-label="All live AI projects"
       className="animate-panel-fade flex flex-col gap-gutter-lg"
     >
-      <div className="flex flex-wrap items-center justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container/70 dark:bg-dark-surface-container/60 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
+      <div className="liquid-glass flex flex-wrap items-center justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
         <div className="flex flex-col gap-gutter-xs max-w-xl">
           <h2 className="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
-            Live AI Projects
+            Projects
           </h2>
           <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
             Production prototypes and open-source tools across multi-agent orchestration, hybrid retrieval, and continuous LLM evaluation.
@@ -58,7 +58,7 @@ export function ProjectsView({ onOpenProject }: ProjectsViewProps) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by title or stack..."
             aria-label="Search projects"
-            className="w-full pl-10 pr-9 py-2 rounded-full bg-light-surface-container-high/80 dark:bg-dark-surface-container-high/80 border border-light-outline-variant/50 dark:border-dark-outline-variant/50 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 dark:placeholder:text-dark-on-surface-variant/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary"
+            className="liquid-glass w-full pl-10 pr-9 py-2 rounded-full bg-light-surface-container-high/68 dark:bg-dark-surface-container-high/68 border border-light-outline-variant/50 dark:border-dark-outline-variant/50 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 dark:placeholder:text-dark-on-surface-variant/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary"
           />
           {query && (
             <button
@@ -84,7 +84,7 @@ export function ProjectsView({ onOpenProject }: ProjectsViewProps) {
           ))}
         </div>
       ) : (
-        <div className="p-gutter-xl rounded-xl bg-light-surface-container/60 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col items-center justify-center gap-gutter-sm text-center">
+        <div className="liquid-glass p-gutter-xl rounded-xl bg-light-surface-container/50 dark:bg-dark-surface-container/42 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col items-center justify-center gap-gutter-sm text-center">
           <p className="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
             No builds match your search
           </p>
@@ -94,7 +94,7 @@ export function ProjectsView({ onOpenProject }: ProjectsViewProps) {
           <button
             type="button"
             onClick={() => setQuery('')}
-            className="mt-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm cursor-pointer hover:opacity-90 transition-opacity duration-120 ease-out"
+            className="liquid-glass mt-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm cursor-pointer hover:opacity-90 transition-opacity duration-120 ease-out"
           >
             Show All Builds
           </button>
