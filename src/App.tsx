@@ -40,7 +40,7 @@ export default function App() {
   /* Project detail modal */
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
 
-  /* Dark / Light mode toggle (defaults to dark, matching the design export) */
+  /* Dark / Light mode toggle (defaults to the user's system theme) */
   const [isDark, setIsDark] = useState<boolean>(() => {
     try {
       const saved = localStorage.getItem(THEME_STORAGE_KEY);
@@ -48,6 +48,10 @@ export default function App() {
       if (saved === 'dark') return true;
     } catch {
       // Ignore storage access errors
+    }
+    // No saved preference: follow the device theme
+    if (typeof window !== 'undefined' && window.matchMedia) {
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
     }
     return true;
   });
