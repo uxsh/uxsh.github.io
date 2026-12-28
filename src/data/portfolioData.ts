@@ -102,11 +102,11 @@ export const PROFILE = {
   phone: '+91-9073369757',
   location: 'Kolkata, India',
   /** Profile portrait — replace with your own photo path or URL anytime */
-  avatarUrl: '/src/assets/images/engineer_avatar_1798298166383.jpg',
+  avatarUrl: '/src/assets/images/avatar.webp',
   /** Resume file downloaded from the resume view */
   resumeUrl: '/src/assets/Shubham_Singh_Resume.docx',
   /** Background atmospheric image behind the glass window */
-  backdropUrl: '/src/assets/images/background.jpg',
+  backdropUrl: '/src/assets/images/background.webp',
   /** External links shown in the sidebar and resume view */
   links: {
     github: 'https://github.com/uxsh',
