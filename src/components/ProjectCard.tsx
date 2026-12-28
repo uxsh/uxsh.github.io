@@ -39,15 +39,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
               />
             </div>
           )}
-          <span
-            className={`liquid-glass absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-lowest/80 backdrop-blur-md font-mono text-mono-sm tabular-nums whitespace-nowrap ${
-              project.badgeTone === 'tertiary'
-                ? 'text-dark-tertiary'
-                : 'text-dark-primary'
-            }`}
-          >
-            {project.badgeText}
-          </span>
+          
         </button>
 
         <div className="p-gutter-md flex flex-col gap-gutter-xs">

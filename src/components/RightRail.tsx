@@ -40,14 +40,14 @@ export function RightRail({ onSelectView, onOpenWorkModal }: RightRailProps) {
       <section className="liquid-glass p-gutter-md rounded-xl bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30 flex flex-col gap-gutter-sm">
         <div className="flex items-center justify-between gap-gutter-sm">
           <h2 className="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
-            Highlights
+            Preview
           </h2>
           <button
             type="button"
             onClick={() => onSelectView('resume')}
             className="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline cursor-pointer whitespace-nowrap"
           >
-            Full Resume
+            View Resume
           </button>
         </div>
 

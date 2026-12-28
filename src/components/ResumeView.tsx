@@ -40,7 +40,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
             className="liquid-glass inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 whitespace-nowrap hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out"
           >
             <Code2 className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>GitHub Profile</span>
+            <span>GitHub</span>
           </a>
 
           <a
@@ -49,7 +49,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
             className="liquid-glass inline-flex items-center justify-center gap-gutter-xs px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border border-light-outline-variant/40 dark:border-dark-outline-variant/40 whitespace-nowrap hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-120 ease-out cursor-pointer"
           >
             <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>Download Resume</span>
+            <span>Resume</span>
           </a>
 
           <button
@@ -57,7 +57,7 @@ export function ResumeView({ onOpenWorkModal }: ResumeViewProps) {
             onClick={onOpenWorkModal}
             className="liquid-glass inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg whitespace-nowrap hover:opacity-90 transition-opacity duration-120 ease-out cursor-pointer"
           >
-            Work With Me
+            Get in touch
           </button>
         </div>
       </div>

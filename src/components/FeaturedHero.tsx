@@ -49,9 +49,7 @@ export function FeaturedHero({ project, onLaunchDemo }: FeaturedHeroProps) {
               Live
             </span>
           </span>
-          <span className="liquid-glass inline-flex items-center px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high/80 backdrop-blur-md border border-dark-outline-variant/40 font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums whitespace-nowrap">
-            {project.badgeText}
-          </span>
+          
         </div>
 
         <div className="flex flex-col gap-gutter-xs">

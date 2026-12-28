@@ -73,7 +73,7 @@ export function MobileHeader({ onOpenWorkView, isWorkActive }: MobileHeaderProps
             : 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container hover:opacity-90'
         }`}
       >
-        Work With Me
+        Contact Me
       </button>
     </header>
   );

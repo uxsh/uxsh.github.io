@@ -94,7 +94,7 @@ export const PROFILE = {
   availabilityText: 'Open to Roles',
   showLiveDot: true,
   /** Sidebar bottom identity badge */
-  statusBadgeTitle: 'B.Tech IT · Student',
+  statusBadgeTitle: 'Software Engineer',
   statusBadgeCopy:
     'Building AI applications and data analytics systems.',
   /** Contact email used for the Work With Me modal copy button */
@@ -117,8 +117,8 @@ export const PROFILE = {
   /** Work With Me card copy on the right rail */
   workCardTitle: 'Work With Me',
   workCardCopy:
-    'For software engineering roles or freelance projects.',
-  workCardButton: 'Contact',
+    'Remote · Software Engineering · Freelance',
+  workCardButton: 'Get in touch',
   /** Inquiry type options shown on the Work With Me screen */
   inquiryTypes: ['Full-Time Role', 'Freelance Project', 'Other'],
 };
@@ -132,14 +132,14 @@ export const FEATURED_PROJECT: ProjectItem = {
   title: 'Meridian',
   category: 'agents',
   description:
-    'Multi-tenant AI workspace OS with RBAC, scoped search, real-time updates, and human-in-the-loop approvals.',
+    'Multi-tenant AI workspace with RBAC, scoped search, real-time updates, and human-in-the-loop approvals.',
   modalDescription:
     'Full-stack Next.js AI workspace built with PostgreSQL, Prisma, Redis/BullMQ, Gemini API, Zod, and Server-Sent Events.',
   badgeText: 'Multi-Tenant',
   badgeTone: 'primary',
   stackShort: 'Next.js · PostgreSQL',
   stackFull: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis/BullMQ', 'Gemini API'],
-  imageUrl: '/src/assets/images/meridian_hero_1798298165527.jpg',
+  imageUrl: '/src/assets/images/',
   imageAlt: 'Meridian multi-agent knowledge graph visualization',
   githubUrl: 'https://github.com/uxsh/meridian',
   liveUrl: 'https://github.com/uxsh',
@@ -194,7 +194,7 @@ export const PROJECTS: ProjectItem[] = [
     badgeTone: 'primary',
     stackShort: 'Docker · PostgreSQL',
     stackFull: ['Docker Compose', 'PostgreSQL', 'RabbitMQ', 'Traefik'],
-    imageUrl: '/src/assets/images/project_vectorforge_1798298166528.jpg',
+    imageUrl: '/src/assets/images/',
     imageAlt: 'PEcAn Docker ecosystem architecture',
     githubUrl: 'https://github.com/uxsh',
     year: '2026',
@@ -229,7 +229,7 @@ export const PROJECTS: ProjectItem[] = [
     badgeTone: 'tertiary',
     stackShort: 'Python · RAG',
     stackFull: ['Python', 'TypeScript', 'SQL', 'RAG'],
-    imageUrl: '/src/assets/images/project_pulseeval_1798298166916.jpg',
+    imageUrl: '/src/assets/images/',
     imageAlt: 'SchemaPilot analytics pipeline',
     githubUrl: 'https://github.com/uxsh',
     year: 'In Progress',
@@ -264,7 +264,7 @@ export const PROJECTS: ProjectItem[] = [
     badgeTone: 'primary',
     stackShort: 'Python · SQL',
     stackFull: ['Python', 'Pandas', 'SQL', 'Excel', 'Power Query'],
-    imageUrl: '/src/assets/images/project_synthflow_1798298166420.jpg',
+    imageUrl: '/src/assets/images/',
     imageAlt: 'Data analytics workbench dashboard',
     githubUrl: 'https://github.com/uxsh',
     year: '2026',
@@ -307,9 +307,9 @@ export const CORE_STACK: string[] = [
 export const HIGHLIGHTS: HighlightItem[] = [
   {
     id: 'education',
-    title: 'B.Tech - IT',
+    title: 'B.Tech - Information Technology',
     subtitle: 'Software Engineering · Data Analytics',
-    period: '2024-28',
+    period: '2028',
   },
   {
     id: 'quant-research',
@@ -324,7 +324,7 @@ export const HIGHLIGHTS: HighlightItem[] = [
  * Edit degree details, coursework, awards, and technical skill groups.
  * ============================================================================ */
 export const RESUME_INTRO =
-  'IT student focused on full-stack AI products and practical data analytics.';
+  '';
 
 export const RESUME_ENTRIES: ResumeEntry[] = [
   {

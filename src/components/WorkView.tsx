@@ -58,10 +58,10 @@ export function WorkView() {
     >
       <header className="liquid-glass p-gutter-lg sm:p-gutter-xl rounded-xl bg-light-surface-container/58 dark:bg-dark-surface-container/50 border border-light-outline-variant/30 dark:border-dark-outline-variant/30">
         <h2 className="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
-          Work With Me
+          Send a message
         </h2>
         <p className="mt-gutter-xs max-w-2xl font-body text-body-md sm:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
-          I’m open to software engineering roles and project collaborations. Reach out through any of the channels below.
+          Open to software engineering roles and project collaboration.
         </p>
       </header>
 

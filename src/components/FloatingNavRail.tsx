@@ -22,7 +22,7 @@ export function FloatingNavRail({
     { id: 'overview', label: 'Home', icon: Home },
     { id: 'projects', label: 'Projects', icon: Code2 },
     { id: 'resume', label: 'Resume', icon: FileText },
-    { id: 'work', label: 'Hire', icon: Handshake },
+    { id: 'work', label: 'Work', icon: Handshake },
   ];
 
   return (

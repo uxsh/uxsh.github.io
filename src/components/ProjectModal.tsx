@@ -88,9 +88,7 @@ export function ProjectModal({
               {project.stackFull.join(' · ')}
             </p>
           </div>
-          <span className="liquid-glass px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums whitespace-nowrap shrink-0">
-            {project.badgeText}
-          </span>
+          
         </div>
 
         {/* Segmented Modal Tabs */}
@@ -268,7 +266,7 @@ export function ProjectModal({
               }}
               className="liquid-glass px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg whitespace-nowrap cursor-pointer hover:opacity-90 transition-opacity duration-120 ease-out"
             >
-              Build Something Similar
+              Contact Me
             </button>
           </div>
         </div>

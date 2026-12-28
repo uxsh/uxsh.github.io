@@ -146,7 +146,7 @@ export default function App() {
                     : 'bg-light-surface-container-high/68 dark:bg-dark-surface-container-high/58 text-light-on-surface dark:text-dark-on-surface border-light-outline-variant/50 dark:border-dark-outline-variant/50 hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest'
                 }`}
               >
-                Resume
+                CV
               </button>
               <button
                 type="button"
@@ -158,7 +158,7 @@ export default function App() {
                     : 'bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border-light-outline-variant/40 dark:border-dark-outline-variant/40 hover:opacity-90'
                 }`}
               >
-                Work With Me
+                Contact
               </button>
             </header>
 
@@ -182,9 +182,7 @@ export default function App() {
                       <h2 className="font-headline text-headline-lg-mobile sm:text-headline-md text-light-on-surface dark:text-dark-on-surface">
                         Featured Projects
                       </h2>
-                      <span className="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums whitespace-nowrap">
-                        {totalLiveBuilds} LIVE BUILDS
-                      </span>
+                      
                     </div>
 
                     {/* Consistent Project Grid: 1-col mobile, 2-col tablet, 3-col desktop */}

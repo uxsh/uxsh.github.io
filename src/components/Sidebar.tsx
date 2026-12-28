@@ -38,7 +38,7 @@ export function Sidebar({ activeView, onSelectView }: SidebarProps) {
     { id: 'overview', label: 'Home', icon: Home },
     { id: 'projects', label: 'Projects', icon: LayoutGrid },
     { id: 'resume', label: 'Resume', icon: GraduationCap },
-    { id: 'work', label: 'Hire', icon: Handshake },
+    { id: 'work', label: 'Work', icon: Handshake },
   ];
 
   return (
@@ -125,7 +125,7 @@ export function Sidebar({ activeView, onSelectView }: SidebarProps) {
           >
             <span className="flex items-center gap-gutter-sm whitespace-nowrap">
               <FileText className="w-[18px] h-[18px] shrink-0" aria-hidden="true" />
-              <span className="font-label text-label-lg">Resume PDF</span>
+              <span className="font-label text-label-lg">View CV</span>
             </span>
             <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
           </button>
